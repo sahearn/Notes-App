@@ -10,7 +10,7 @@ A fairly basic personal web-based notes app with Markdown support and a REST API
 - MySQL
 
 ## My Approach
-I started with inspiration and core code from fundaofwebit.com's ["PHP Ajax CRUD with Bootstrap Modal without page reload"](https://www.fundaofwebit.com/post/php-ajax-crud-operations-without-page-reload-using-jQuery-Ajax-mySQL). I cleaned it up to better adhere to PHP and MySQL security and best practices (including note encryption), added Markdown support, and made some markup corrections for W3C validation. As the referenced article suggests, this uses Bootstrap and jQuery for modal operations. I used AI tools to assist with logic suggestions and some jQuery functions, but all other coding (beyond the initial source from fundaofwebit.com) is my own.
+I started with inspiration and core code from fundaofwebit.com's ["PHP Ajax CRUD with Bootstrap Modal without page reload"](https://www.fundaofwebit.com/post/php-ajax-crud-operations-without-page-reload-using-jQuery-Ajax-mySQL). I cleaned it up to better adhere to PHP and MySQL security and best practices (including note encryption), added Markdown support, and made some markup corrections for W3C validation. As the referenced article suggests, this uses Bootstrap and jQuery for modal operations. Disclaimer: I used AI tools to assist with logic suggestions and some jQuery functions, but all other coding (beyond the initial source from fundaofwebit.com) is my own.
 
 ## Installation
 1. Create a database table "notes" with 5 columns:
